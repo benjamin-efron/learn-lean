@@ -1,0 +1,14 @@
+name = "learn_lean"
+version = "0.1.0"
+# `lake build` builds these. Scratch is left out so experiments can be broken.
+defaultTargets = ["FPIL"]
+
+# Functional Programming in Lean — https://lean-lang.org/functional_programming_in_lean/
+[[lean_lib]]
+name = "FPIL"
+globs = ["FPIL.+"]   # FPIL.lean plus every file under FPIL/ (no need to import them)
+
+# Throwaway experiments. Build explicitly with `lake build Scratch`.
+[[lean_lib]]
+name = "Scratch"
+globs = ["Scratch.+"]
